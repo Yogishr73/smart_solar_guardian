@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Sun rays -->
+  <path d="M12 2v2" stroke="#f59e0b" />
+  <path d="M12 20v2" stroke="#f59e0b" />
+  <path d="M4.93 4.93l1.41 1.41" stroke="#f59e0b" />
+  <path d="M17.66 17.66l1.41 1.41" stroke="#f59e0b" />
+  <path d="M2 12h2" stroke="#f59e0b" />
+  <path d="M20 12h2" stroke="#f59e0b" />
+  <path d="M6.34 17.66l-1.41 1.41" stroke="#f59e0b" />
+  <path d="M19.07 4.93l-1.41 1.41" stroke="#f59e0b" />
+  <!-- Central solar panel hexagon/shield -->
+  <polygon points="12 5 19 9 19 15 12 19 5 15 5 9 12 5" fill="#080c12" stroke="#10b981" stroke-width="1.5" />
+  <!-- Solar panel grid lines inside shield -->
+  <line x1="9" y1="7" x2="9" y2="17" stroke="#10b981" stroke-width="1" />
+  <line x1="15" y1="7" x2="15" y2="17" stroke="#10b981" stroke-width="1" />
+  <line x1="6" y1="12" x2="18" y2="12" stroke="#10b981" stroke-width="1" />
+</svg>
